@@ -194,7 +194,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.96575785, b: 1, a: 1}
+  m_Color: {r: 0.055980783, g: 0.24821156, b: 0.6981132, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -224,8 +224,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _textGUI: {fileID: 5674350260351821633}
-  _boxWidth: 260
-  _lineSpacing: 22
-  _boxBoundOffset: 7
-  _textHorizontalOffset: 15
   SpacingHeight: 0
